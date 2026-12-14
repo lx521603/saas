@@ -28,14 +28,16 @@ export default defineNuxtConfig({
   compatibilityDate: '2026-06-30',
 
   nitro: {
-    port: 3002,
-    prerender: {
-      routes: [
-        '/'
-      ],
-      crawlLinks: true
+  port: 3002,
+  prerender: {
+    routes: [
+      '/'
+    ],
+    crawlLinks: true,
+    ignore: ['/_og/**']
     }
   },
+
 
   eslint: {
     config: {
