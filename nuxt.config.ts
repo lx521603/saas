@@ -33,9 +33,11 @@ export default defineNuxtConfig({
     routes: [
       '/'
     ],
-    crawlLinks: true,
-    ignore: ['/_og/**']
-    }
+    crawlLinks: true
+    },
+    routeRules: {
+    '/_og/**': { prerender: false },
+    },
   },
 
 
